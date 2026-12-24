@@ -1,0 +1,38 @@
+{
+  "apps": [
+    {
+      "id": "omasonic",
+      "name": "OMA-Sonic",
+      "kind": "desktop",
+      "latest": "v24",
+      "zip_prefix": "omasonic",
+      "design": "서버 전용. 내부서버(Tocata, 앱 켜면 자동 실행·접속 127.0.0.1:4224)와 외부서버(OpenSubsonic: Navidrome/Gonic 등)만. 로컬 폴더 스캔·로컬 플레이리스트·DLNA·LMS 없음. OMA-MP3와 설정·데이터 분리.",
+      "features": [
+        "내부서버 Tocata 자동 실행·접속",
+        "외부서버 OpenSubsonic 연결",
+        "플레이리스트(왼쪽)/재생목록(가운데)/Queue(오른쪽, 같은 곡·순서)",
+        "표지·즐겨찾기·스마트/동적리스트·유사곡·장르·폴더 보기·테마 8종",
+        "옛 설정에서 서버 항목만 이어받기 (원본 유지)"
+      ],
+      "memo": "2026-12-24 Bufflo 지시로 OMA-MP3와 분리. identifier com.bufflo.omasonic, 설정 ~/.config/omasonic, 내부서버 데이터 ~/.local/share/omasonic/tocata. 실제 서버 접속/재생은 PC 확인 전.",
+      "versions": [
+        {
+          "version": "v24",
+          "date": "2026-12-24",
+          "note": "deb 업데이트 수정: 옛 bufflosonic 패키지와 공존해 옛 앱이 실행되던 문제. deb Conflicts/Replaces 선언, mainBinaryName 고정, 정확한 버전 deb만 골라 원자적으로 교체 설치하는 build-deb.sh 추가, studio json app_no 30 추가."
+        },
+        {
+          "version": "v23",
+          "date": "2026-12-24",
+          "note": "서버 전용 분리: 로컬 스캔/로컬 플레이리스트/DLNA/LMS 제거, OMA-MP3와 정체성·설정·데이터 분리, 옛 서버 설정 이어받기."
+        },
+        {
+          "version": "v22",
+          "date": "2026-12-24",
+          "note": "BuffloSonic v21 그대로, 이름만 OMA-Sonic으로 변경."
+        }
+      ],
+      "app_no": 30
+    }
+  ]
+}
