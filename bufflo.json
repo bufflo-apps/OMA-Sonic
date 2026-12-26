@@ -5,7 +5,7 @@
  "kind": "linux",
  "version": "v24",
  "display_version": "0.24.0",
- "released_at": "2026-12-25",
+ "released_at": "2026-12-27",
  "summary": "Subsonic/Navidrome-only player, one source. 4 columns: 플레이리스트 (left, Albums/Artists tabs) / 재생목록 (center) / Queue (right, same songs same order) / Now playing + Next up 10. Rows: cover, artist, title, year, genre max 2. Cover click plays, hover shows big cover. Name in title bar only, 10 themes, English default / Korean saved, fast tooltips.",
  "category": "데스크톱·유틸리티",
  "title_ko": "OMA-Sonic",
